@@ -1,0 +1,14 @@
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\bin\Debug\net9.0\Atividade.exe
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\bin\Debug\net9.0\Atividade.deps.json
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\bin\Debug\net9.0\Atividade.runtimeconfig.json
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\bin\Debug\net9.0\Atividade.dll
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\bin\Debug\net9.0\Atividade.pdb
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\Atividade.AssemblyInfoInputs.cache
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\Atividade.AssemblyInfo.cs
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\Atividade.csproj.CoreCompileInputs.cache
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\Atividade.dll
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\refint\Atividade.dll
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\Atividade.pdb
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\Atividade.genruntimeconfig.cache
+C:\Users\manoe\Desktop\12 - Codificação Back End\atv1-back\atividade\obj\Debug\net9.0\ref\Atividade.dll
